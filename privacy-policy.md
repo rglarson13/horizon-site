@@ -3,7 +3,7 @@ layout: page
 title: Privacy Policy
 ---
 
-**Effective date: November 2, 2026**
+**Effective date: November 3, 2026**
 
 Horizon is a net-worth tracking app. This policy is short because the honest answer to "what do you do with my data?" is: nothing. We never see it.
 
@@ -18,7 +18,7 @@ Nothing. We have nothing to collect because your financial data never comes to u
 - **No account.** There is no sign-up, no email, no password, and no user ID. We have no way to know who you are.
 - **No servers of ours.** Horizon has no backend. Your accounts, balances, income, goals, and settings are stored in a local database on your device and nowhere else.
 - **No analytics or tracking.** The app does not collect or use your data for analytics or advertising, contains no crash reporter that phones home, and performs no telemetry of any kind.
-- **No bank access.** Horizon never connects to your bank. Every number in the app is one you typed in yourself.
+- **No bank access.** Horizon never connects to your bank. Every account figure in it is one you typed in yourself; the only numbers it starts with are three default growth rates, which you can change.
 - **No ads.** There is no advertising in Horizon and no advertising SDK in it.
 
 ## Network connections the app makes
@@ -31,7 +31,7 @@ App installs and updates through Google Play are handled by Google Play itself a
 
 All of your data is kept in a local database on your device. If you delete the app, that database is deleted with it.
 
-**Because of this, exporting is your only backup.** Exports are created only when you choose to make one, in one of three places: a full backup from Settings → Back up your data; a spreadsheet of the accounts-by-years table from that table's own "Export as a spreadsheet" button; or, if Horizon ever hits a problem it can't recover from, a full backup from the "Export a backup" button on the screen it shows instead -- offered whenever its database can still be read, which is every case except the database failing to open at all. In every case, Horizon writes the file and hands it to your phone's own share sheet -- you choose where it goes. Restoring works the same way in reverse, through your device's own file picker, or by pasting a backup's text into Horizon yourself. What you do with an export file -- save it, email it, move it to another phone -- is entirely your choice and happens through your device's features, not through any service of ours.
+**Because of this, exporting is your only backup.** Exports are created only when you choose to make one, in one of three places: a full backup from Settings → Back up your data; a spreadsheet of the accounts-by-years table from that table's own "Export as a spreadsheet" button; or, if Horizon ever hits a problem it can't recover from, a full backup from the "Export a backup" button on the screen it shows instead -- offered whenever its database can still be read, which is every case except the database failing to open, or failing to be brought up to date after an app update. In every case, Horizon writes the file and hands it to your phone's own share sheet -- you choose where it goes. Restoring works the same way in reverse, through your device's own file picker, or by pasting a backup's text into Horizon yourself. What you do with an export file -- save it, email it, move it to another phone -- is entirely your choice and happens through your device's features, not through any service of ours.
 
 A full backup contains everything Horizon knows about your finances, in plain readable text; a spreadsheet contains the accounts, balances, and money in and out shown in the table. Treat either the way you would treat any document containing your account balances.
 
