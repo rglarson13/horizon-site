@@ -37,6 +37,7 @@ Your financial data stays in your hands.
 - See growth and contributions broken out separately, so you can tell when compounding starts to outpace what you put in
 - Model contributions that change over time -- step up, wind down, or stop
 - Real employer matches, capped against the salary you choose
+- Plan for things you don't have yet -- a cabin in 2030, a side job starting in 2029 -- and see them count only from the year they begin
 - Group accounts into goals, and plan what you'll spend from them
 - Get warned when a goal can't fund its own plan
 - Compare scenarios side by side without touching your real numbers
