@@ -174,7 +174,7 @@ When adding new features or sections:
 
 ## Still outstanding
 
-- **Screenshots.** The landing page has the feature graphic but no screenshots. The nine in `assets/images/screenshots/` date from August 2026 and show screens that have since changed; retake them before using any (`~/savingsplan/docs/store-listing.md` says how).
+- **At launch:** replace "Coming to Google Play" and the tester invitation with the store link. The example household is in the app from 1.0.0, so the landing page can then say that visitors can load the one in the screenshots.
 
 ## A real person made this
 

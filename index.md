@@ -15,6 +15,10 @@ Horizon answers one question:
 
 Every account, contribution, employer match, and growth assumption is projected forward -- so the plan you have in your head becomes a number you can check.
 
+<div>
+  <img src="{{ '/assets/images/screenshots/01-dashboard.png' | relative_url }}" alt="Horizon's Dashboard: net worth of $855,117 in 2026, with projections of $1.18M in 2028, $1.72M in 2031 and $2.55M in 2036, a savings rate, and three goals" class="hero-screenshot">
+</div>
+
 ## Built differently
 
 Horizon is a net-worth projection app, not a budgeting app.
@@ -49,6 +53,40 @@ Your financial data stays in your hands.
 Horizon keeps a firm line between the two. A balance you have actually recorded is a fact and is never overwritten by a projection. Everything else is derived from those facts, live -- so changing a growth assumption changes the forecast and nothing else.
 
 That distinction is why a projection can be trusted: nothing in the app quietly turns a guess into history.
+
+## See it in action
+
+<div class="feature-block" markdown="1">
+
+### Twenty-five years, one chart
+
+Tap any year to see where it lands, and when growth is projected to outpace what you put in.
+
+<img src="{{ '/assets/images/screenshots/02-horizon-chart.png' | relative_url }}" alt="Chart of projected net worth rising from $855K in 2026 to $6.25M in 2051, with 2033 selected at $2.08M">
+
+</div>
+
+<div class="feature-block" markdown="1">
+
+### Open a year, see every account
+
+Growth, contributions, and goal spending are listed separately, so you can see what moved each balance.
+
+<img src="{{ '/assets/images/screenshots/03-year-by-section.png' | relative_url }}" alt="The year 2033 opened up, listing retirement, healthcare, college, and real estate accounts with the growth and contributions for each">
+
+</div>
+
+<div class="feature-block" markdown="1">
+
+### What if returns are lower?
+
+Compare two scenarios on the same scale, without touching your real numbers.
+
+<img src="{{ '/assets/images/screenshots/10-compare-scenarios.png' | relative_url }}" alt="Two scenarios compared in 2051: $6.25M in My Plan and $4.66M in Lower returns, each with its own chart">
+
+</div>
+
+The household in these screenshots is made up.
 
 ## Get Horizon
 
