@@ -3,7 +3,7 @@ layout: page
 title: Privacy Policy
 ---
 
-**Effective date: November 3, 2026**
+**Effective date: December 23, 2026**
 
 Horizon is a net-worth tracking app. This policy is short because the honest answer to "what do you do with my data?" is: nothing. We never see it.
 
@@ -63,4 +63,4 @@ If this policy changes, the new version will be published at the same location a
 
 ## Contact
 
-Questions about this policy: [HorizonNetWorthApp@gmail.com](mailto:HorizonNetWorthApp@gmail.com)
+Questions about this policy: [BobTheAppDev@gmail.com](mailto:BobTheAppDev@gmail.com)

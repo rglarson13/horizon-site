@@ -6,7 +6,7 @@ title: Get Help
 Need help with Horizon?
 
 Email:
-[HorizonNetWorthApp@gmail.com](mailto:HorizonNetWorthApp@gmail.com)
+[BobTheAppDev@gmail.com](mailto:BobTheAppDev@gmail.com)
 
 When reporting a bug, please include:
 

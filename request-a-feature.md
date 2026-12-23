@@ -31,6 +31,6 @@ The most helpful requests include:
 
 Email your idea to:
 
-[HorizonNetWorthApp@gmail.com](mailto:HorizonNetWorthApp@gmail.com)
+[BobTheAppDev@gmail.com](mailto:BobTheAppDev@gmail.com)
 
 Thanks for helping make Horizon better.

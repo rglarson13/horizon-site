@@ -30,7 +30,7 @@ a cosmetic problem.
    - Keep the site's Jekyll front matter (`layout: page`, `title: Privacy Policy`) at the top --
      the app repo's copy doesn't have this, don't drop it.
    - The site's own convention is a clickable contact link:
-     `[HorizonNetWorthApp@gmail.com](mailto:HorizonNetWorthApp@gmail.com)` -- the app repo's copy
+     `[BobTheAppDev@gmail.com](mailto:BobTheAppDev@gmail.com)` -- the app repo's copy
      is plain text. Convert it; don't port the plain-text version.
    - Carry the effective date over exactly as written in the app repo -- it's the authoritative
      version.

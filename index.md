@@ -54,7 +54,7 @@ That distinction is why a projection can be trusted: nothing in the app quietly 
 
 Coming to Google Play.
 
-Want to help test Horizon before it's released? [Email me](mailto:HorizonNetWorthApp@gmail.com?subject=I%27d%20like%20to%20help%20test%20Horizon) and I'll add you to the testing group.
+Want to help test Horizon before it's released? [Email me](mailto:BobTheAppDev@gmail.com?subject=I%27d%20like%20to%20help%20test%20Horizon) and I'll add you to the testing group.
 
 ## Learn more
 

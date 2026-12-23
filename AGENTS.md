@@ -174,8 +174,7 @@ When adding new features or sections:
 
 ## Still outstanding
 
-- **The contact address.** `HorizonNetWorthApp@gmail.com` appears on every page and in `_config.yml`, and did not exist when it was written. A single shared address across both apps was under consideration instead.
-- **Screenshots.** The landing page has the feature graphic but no screenshots; Runway's has both, and Google Play requires at least two.
+- **Screenshots.** The landing page has the feature graphic but no screenshots. The nine in `assets/images/screenshots/` date from August 2026 and show screens that have since changed; retake them before using any (`~/savingsplan/docs/store-listing.md` says how).
 
 ## A real person made this
 
