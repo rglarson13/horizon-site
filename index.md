@@ -16,7 +16,7 @@ Horizon answers one question:
 Every account, contribution, employer match, and growth assumption is projected forward -- so the plan you have in your head becomes a number you can check.
 
 <div>
-  <img src="{{ '/assets/images/screenshots/01-dashboard.png' | relative_url }}" alt="Horizon's Dashboard: net worth of $855,117 in 2026, with projections of $1.18M in 2028, $1.72M in 2031 and $2.55M in 2036, a savings rate, and three goals" class="hero-screenshot">
+  <img src="{{ '/assets/images/screenshots/01-dashboard.png' | relative_url }}" alt="Horizon's Dashboard: net worth of $855,117 in 2026, with projections of $1.14M in 2028, $1.65M in 2031 and $2.43M in 2036, a savings rate, and three goals" class="hero-screenshot">
 </div>
 
 ## Built differently
@@ -62,7 +62,7 @@ That distinction is why a projection can be trusted: nothing in the app quietly 
 
 Tap any year to see where it lands, and when growth is projected to outpace what you put in.
 
-<img src="{{ '/assets/images/screenshots/02-horizon-chart.png' | relative_url }}" alt="Chart of projected net worth rising from $855K in 2026 to $6.25M in 2051, with 2033 selected at $2.08M">
+<img src="{{ '/assets/images/screenshots/02-horizon-chart.png' | relative_url }}" alt="Chart of projected net worth rising from $855K in 2026 to $6.25M in 2051, with 2033 selected at $1.99M">
 
 </div>
 

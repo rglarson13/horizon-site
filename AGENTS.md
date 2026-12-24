@@ -147,7 +147,7 @@ Avoid:
 
 The palette and the stylesheet are shared with runway-site on purpose -- the served CSS is currently byte-for-byte identical. Diverging the two sites' look is a decision to make deliberately, not a side effect of editing one of them.
 
-Store and hero artwork is **generated**, not hand-made: `assets/feature-graphic-source.js` renders it from the same geometry and palette as the app's own icons (`~/savingsplan/assets/icon-source.js`), so the listing and the installed app cannot drift apart. Change the tagline or the colour there and re-run it; do not edit the PNG.
+Store and hero artwork is **generated**, not hand-made: `assets/feature-graphic-source.js` renders it from the same geometry and palette as the app's own icons (`~/savingsplan/assets/icon-source.js`), so the listing and the installed app cannot drift apart. Change the tagline or the colour there and re-run it; do not edit the PNG. The captioned Play Store screenshots in `assets/images/store/` work the same way: `assets/store-screenshots-source.js` builds them from the plain captures in `assets/images/screenshots/`.
 
 ## Accessibility
 
